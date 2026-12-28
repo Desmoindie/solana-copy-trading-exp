@@ -131,7 +131,7 @@ During the pilot, we will privately share our results with Harmonic, including w
 
 ## About us
 
-Independent developer, trading personal funds only. No clients and no outside investors. Ready to complete the KYC and AML checks required for admission.
+I am one independent developer, trading personal funds only. "We" on this page means me and my system. No clients and no outside investors. Ready to complete the KYC and AML checks required for admission.
 
 ## Contact
 
